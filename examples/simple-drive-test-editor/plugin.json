@@ -1,0 +1,23 @@
+{
+  "id": "simple-drive.test-editor",
+  "name": "Test Editor",
+  "version": "1.0.0",
+  "apiVersion": "1.0",
+  "requires": ["simple-drive.core"],
+  "capabilities": ["editable-content", "preview-content"],
+  "mimeTypes": ["text/plain"],
+  "extensions": ["txt"],
+  "adapterClass": "pl.windroos.sd.plugins.testeditor.TextPlainEditableAdapter",
+  "previewProviderClass": "pl.windroos.sd.plugins.testeditor.TextPlainPreviewProvider",
+  "frontend": { "entry": "frontend/plugin.js" },
+  "backend": { "artifact": "backend/plugin.jar" },
+  "hotUnloadable": true,
+  "config": [
+    {
+      "key": "max_edit_size_bytes",
+      "type": "int",
+      "default": "1048576",
+      "description": "Maksymalny rozmiar edytowanej treści text/plain w bajtach"
+    }
+  ]
+}
