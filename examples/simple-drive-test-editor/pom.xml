@@ -6,7 +6,7 @@
 
     <groupId>pl.windroos</groupId>
     <artifactId>simple-drive.test-editor</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>0.1.0</version>
     <packaging>jar</packaging>
 
     <name>simple-drive.test-editor</name>
@@ -22,7 +22,7 @@
         <dependency>
             <groupId>pl.windroos</groupId>
             <artifactId>sd-sdk</artifactId>
-            <version>1.0.0-SNAPSHOT</version>
+            <version>0.1.0</version>
             <scope>provided</scope>
         </dependency>
 

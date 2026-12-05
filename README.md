@@ -41,6 +41,9 @@ at `examples/simple-drive-test-editor/target/plugin/`.
 - [Java API](docs/java-api.md) — SDK types.
 - [Frontend](docs/frontend.md) — frontend provider contract.
 - [Install and operate](docs/install-and-operate.md) — installation, enable/disable, diagnostics.
+- [Versioning](docs/versioning.md) — SDK version vs `apiVersion`.
+- [Changelog](CHANGELOG.md) — release notes.
+- [Contributing](CONTRIBUTING.md) — reporting issues and contributing.
 
 ## Licensing
 

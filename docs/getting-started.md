@@ -29,7 +29,7 @@ The reference plugin is `examples/simple-drive-test-editor/`:
 ## Write your own plugin
 
 1. Create a new Maven project that depends on
-   `pl.windroos:sd-sdk:1.0.0-SNAPSHOT` with scope `provided`.
+   `pl.windroos:sd-sdk:0.1.0` with scope `provided`.
 2. Implement `EditableContentAdapter`, `DocumentPreviewProvider`, or
    both (see [Extension points](extension-points.md)).
 3. Write a `plugin.json` manifest (see [Manifest reference](manifest.md)).

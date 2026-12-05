@@ -1,7 +1,7 @@
 # Java API
 
 The SDK is the package `pl.windroos.sd.sdk`, artifact
-`pl.windroos:sd-sdk:1.0.0-SNAPSHOT`. It contains interfaces and DTOs
+`pl.windroos:sd-sdk:0.1.0`. It contains interfaces and DTOs
 only — no repositories, services or internal classes.
 
 ## DocumentDescriptor
@@ -69,6 +69,6 @@ runtime, so do not bundle the SDK into your plugin jar:
     <dependency>
       <groupId>pl.windroos</groupId>
       <artifactId>sd-sdk</artifactId>
-      <version>1.0.0-SNAPSHOT</version>
+      <version>0.1.0</version>
       <scope>provided</scope>
     </dependency>
