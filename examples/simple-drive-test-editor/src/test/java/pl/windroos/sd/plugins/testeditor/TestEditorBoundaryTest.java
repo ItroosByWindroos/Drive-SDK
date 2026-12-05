@@ -16,9 +16,9 @@ import java.util.stream.Stream;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /**
- * Granica SDK (PLUG-5.4-BE): plugin referencyjny może importować wyłącznie
- * publiczny {@code pl.windroos.sd.sdk} i JDK. Import repozytoriów/serwisów core
- * łamie model „closed core, public SDK".
+ * SDK boundary (PLUG-5.4-BE): the reference plugin may import only the public
+ * {@code pl.windroos.sd.sdk} and the JDK. Importing core repositories/services
+ * breaks the "closed core, public SDK" model.
  */
 class TestEditorBoundaryTest {
 
@@ -27,7 +27,7 @@ class TestEditorBoundaryTest {
         "pl.windroos.sd.sdk.");
 
     @Test
-    @DisplayName("plugin importuje wyłącznie publiczny SDK + JDK")
+    @DisplayName("plugin imports only the public SDK + JDK")
     void pluginImportsAreBounded() throws IOException {
         Path srcDir = Path.of("src/main/java");
         Pattern importPattern = Pattern.compile("^\\s*import\\s+([\\w.]+)\\s*;");
@@ -47,6 +47,6 @@ class TestEditorBoundaryTest {
             }
         }
         assertTrue(violations.isEmpty(),
-            "Plugin importuje spoza publicznego SDK:\n" + String.join("\n", violations));
+            "Plugin imports outside the public SDK:\n" + String.join("\n", violations));
     }
 }

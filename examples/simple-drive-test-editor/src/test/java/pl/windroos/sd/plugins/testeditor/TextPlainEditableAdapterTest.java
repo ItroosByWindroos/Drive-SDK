@@ -14,7 +14,7 @@ class TextPlainEditableAdapterTest {
     private final TextPlainEditableAdapter adapter = new TextPlainEditableAdapter();
 
     @Test
-    @DisplayName("obsługuje text/plain i rozszerzenie txt")
+    @DisplayName("supports text/plain and the txt extension")
     void supports() {
         assertTrue(adapter.supports(new DocumentDescriptor(null, "a.txt", "txt", "text/plain", null)));
         assertTrue(adapter.supports(new DocumentDescriptor(null, "a.txt", "txt", null, null)));
@@ -22,7 +22,7 @@ class TextPlainEditableAdapterTest {
     }
 
     @Test
-    @DisplayName("read/write roundtrip zachowuje treść")
+    @DisplayName("read/write roundtrip preserves content")
     void roundtrip() {
         DocumentDescriptor doc = new DocumentDescriptor(null, "a.txt", "txt", "text/plain", null);
         EditableContent content = adapter.read(doc, "hello");
@@ -33,7 +33,7 @@ class TextPlainEditableAdapterTest {
     }
 
     @Test
-    @DisplayName("deklaruje stabilne providerId")
+    @DisplayName("declares a stable providerId")
     void providerId() {
         assertEquals("simple-drive.test-editor", adapter.providerId());
     }

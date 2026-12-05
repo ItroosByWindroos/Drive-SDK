@@ -4,10 +4,11 @@ import pl.windroos.sd.sdk.DocumentDescriptor;
 import pl.windroos.sd.sdk.DocumentPreviewProvider;
 
 /**
- * Referencyjny provider podglądu pluginu {@code simple-drive.test-editor}
- * (BACKLOG_8 PLUG-2.1-BE): deklaruje podgląd {@code text} dla {@code text/plain}.
- * Pokazuje, że plugin ładuje provider preview przez manifest i rejestruje go
- * w rejestrze core wyłącznie przez publiczne SDK (bez importu internals).
+ * Reference preview provider for the {@code simple-drive.test-editor} plugin
+ * (BACKLOG_8 PLUG-2.1-BE): declares a {@code text} preview for {@code text/plain}.
+ * Shows that a plugin loads the preview provider via the manifest and registers
+ * it in the core registry exclusively via the public SDK (without importing
+ * internals).
  */
 public final class TextPlainPreviewProvider implements DocumentPreviewProvider {
 

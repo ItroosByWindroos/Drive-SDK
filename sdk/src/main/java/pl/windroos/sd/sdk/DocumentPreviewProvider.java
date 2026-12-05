@@ -1,22 +1,22 @@
 package pl.windroos.sd.sdk;
 
 /**
- * Extension point podglądu dokumentów (ADR 0003, BACKLOG_8 PLUG-2.1-BE).
+ * Document preview extension point (ADR 0003, BACKLOG_8 PLUG-2.1-BE).
  *
- * Provider deklaruje typ podglądu obsługiwany dla danego dokumentu (np.
- * {@code image}, {@code pdf}, {@code text} albo typ własny). Core wybiera
- * provider deterministycznie i ma fallback do wbudowanego podglądu, gdy
- * provider nie istnieje albo jest wyłączony. Renderowanie podglądu pozostaje
- * po stronie frontendu (jak dla typów wbudowanych).
+ * A provider declares the preview type it supports for a given document
+ * (e.g. {@code image}, {@code pdf}, {@code text} or a custom type). The core
+ * selects a provider deterministically and falls back to the built-in preview
+ * when the provider is missing or disabled. Rendering the preview remains the
+ * frontend's responsibility (as with built-in types).
  */
 public interface DocumentPreviewProvider {
 
-    /** Stabilny identyfikator providera, np. {@code simple-drive.markdown}. */
+    /** Stable provider identifier, e.g. {@code simple-drive.markdown}. */
     String providerId();
 
-    /** Czy provider obsługuje podgląd danego dokumentu (po MIME albo rozszerzeniu). */
+    /** Whether the provider supports a preview for the given document (by MIME type or extension). */
     boolean supports(DocumentDescriptor document);
 
-    /** Kanoniczny typ podglądu, np. {@code image}, {@code pdf}, {@code text} lub własny. */
+    /** Canonical preview type, e.g. {@code image}, {@code pdf}, {@code text} or a custom type. */
     String previewType();
 }

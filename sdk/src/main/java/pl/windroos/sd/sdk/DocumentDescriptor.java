@@ -3,9 +3,9 @@ package pl.windroos.sd.sdk;
 import java.util.UUID;
 
 /**
- * Minimalny opis dokumentu przekazywany adapterom edytowalnej treści (publiczne
- * SDK, ADR 0003). Nie zawiera ACL, repozytoriów ani stanu lifecycle; core
- * pozostaje właścicielem tych decyzji.
+ * Minimal document description passed to editable content adapters (public
+ * SDK, ADR 0003). It contains no ACL, repositories or lifecycle state; the
+ * core remains the owner of those decisions.
  */
 public record DocumentDescriptor(
     UUID id,

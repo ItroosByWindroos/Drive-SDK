@@ -7,10 +7,10 @@ import pl.windroos.sd.sdk.EditableContentAdapter;
 import java.util.Set;
 
 /**
- * Referencyjny plugin `simple-drive.test-editor` (BACKLOG_8 PLUG-5-BE): adapter
- * edytowalnej treści dla `text/plain`. Pokazuje, że plugin ładuje się przez
- * loader i rejestruje w rejestrze core wyłącznie przez publiczne SDK
- * (bez importu internals).
+ * Reference plugin `simple-drive.test-editor` (BACKLOG_8 PLUG-5-BE): editable
+ * content adapter for `text/plain`. Shows that a plugin loads through the
+ * loader and registers in the core registry exclusively via the public SDK
+ * (without importing internals).
  */
 public final class TextPlainEditableAdapter implements EditableContentAdapter {
 

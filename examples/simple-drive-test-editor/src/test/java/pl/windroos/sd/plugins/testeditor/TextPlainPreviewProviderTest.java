@@ -13,7 +13,7 @@ class TextPlainPreviewProviderTest {
     private final TextPlainPreviewProvider provider = new TextPlainPreviewProvider();
 
     @Test
-    @DisplayName("obsługuje text/plain i zwraca preview type text")
+    @DisplayName("supports text/plain and returns preview type text")
     void supportsAndType() {
         assertTrue(provider.supports(new DocumentDescriptor(null, "a.txt", "txt", "text/plain", null)));
         assertFalse(provider.supports(new DocumentDescriptor(null, "a.md", "md", "text/markdown", null)));

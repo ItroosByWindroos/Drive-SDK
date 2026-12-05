@@ -17,9 +17,9 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /**
- * Granica publicznego SDK (BACKLOG_8 PLUG-1.1-BE): pakiet {@code pl.windroos.sd.sdk}
- * może importować wyłącznie JDK i adnotacje Jacksona. Import repozytoriów,
- * serwisów core ani klas JAX-RS łamie kontrakt „closed core, public SDK".
+ * Public SDK boundary (BACKLOG_8 PLUG-1.1-BE): the package {@code pl.windroos.sd.sdk}
+ * may import only the JDK and Jackson annotations. Importing repositories,
+ * core services or JAX-RS classes breaks the "closed core, public SDK" contract.
  */
 class SdkBoundaryTest {
 
@@ -28,11 +28,11 @@ class SdkBoundaryTest {
         "com.fasterxml.jackson.annotation.");
 
     @Test
-    @DisplayName("SDK nie importuje internals core")
+    @DisplayName("SDK does not import core internals")
     void sdkImportsAreBounded() throws IOException {
         Path sdkDir = Path.of("src/main/java/pl/windroos/sd/sdk");
-        assertNotNull(sdkDir, "nie znaleziono katalogu SDK (src/main/java/pl/windroos/sd/sdk)");
-        assertTrue(Files.isDirectory(sdkDir), "katalog SDK nie istnieje");
+        assertNotNull(sdkDir, "SDK directory not found (src/main/java/pl/windroos/sd/sdk)");
+        assertTrue(Files.isDirectory(sdkDir), "SDK directory does not exist");
 
         Pattern importPattern = Pattern.compile("^\\s*import\\s+([\\w.]+)\\s*;");
         List<String> violations = new ArrayList<>();
@@ -51,6 +51,6 @@ class SdkBoundaryTest {
             }
         }
         assertTrue(violations.isEmpty(),
-            "SDK importuje typy spoza dozwolonego zbioru:\n" + String.join("\n", violations));
+            "SDK imports types outside the allowed set:\n" + String.join("\n", violations));
     }
 }

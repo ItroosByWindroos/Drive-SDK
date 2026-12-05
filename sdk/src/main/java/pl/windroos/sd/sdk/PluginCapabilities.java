@@ -1,15 +1,15 @@
 package pl.windroos.sd.sdk;
 
 /**
- * Katalog capability v1 (ADR 0003). Deklarowane w manifeście i walidowane
- * przez core; nieznana capability blokuje plugin.
+ * The v1 capability catalog (ADR 0003). Declared in the manifest and validated
+ * by the core; an unknown capability blocks the plugin.
  */
 public final class PluginCapabilities {
 
-    /** Extension point: adapter edytowalnej treści (read/write realizuje core). */
+    /** Extension point: editable content adapter (the core performs the actual read/write). */
     public static final String EDITABLE_CONTENT = "editable-content";
 
-    /** Extension point: provider podglądu dokumentu (read-only; core wybiera i fallbackuje). */
+    /** Extension point: document preview provider (read-only; the core selects and falls back). */
     public static final String PREVIEW_CONTENT = "preview-content";
 
     private PluginCapabilities() {

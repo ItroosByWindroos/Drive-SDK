@@ -1,8 +1,8 @@
 package pl.windroos.sd.sdk;
 
 /**
- * Edytowalna reprezentacja treści dokumentu (publiczne SDK).
- * Dla Markdowna: contentType = text/markdown, text = surowy Markdown.
+ * Editable representation of document content (public SDK).
+ * For Markdown: contentType = text/markdown, text = raw Markdown.
  */
 public record EditableContent(String contentType, String text) {
 }

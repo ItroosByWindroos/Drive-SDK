@@ -4,7 +4,7 @@ import com.fasterxml.jackson.annotation.JsonProperty;
 
 import java.util.List;
 
-/** Status załadowanego pluginu (do `/admin/plugins` i logów startowych). */
+/** Status of a loaded plugin (for `/admin/plugins` and startup logs). */
 public record PluginStatus(
     @JsonProperty("id") String id,
     @JsonProperty("name") String name,

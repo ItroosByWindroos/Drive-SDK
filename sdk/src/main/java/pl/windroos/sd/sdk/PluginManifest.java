@@ -4,7 +4,7 @@ import com.fasterxml.jackson.annotation.JsonProperty;
 
 import java.util.List;
 
-/** Zadeklarowany manifest pluginu (`plugin.json`), wg BACKLOG_8 PLUG-1.2-BE. */
+/** The declared plugin manifest (`plugin.json`), per BACKLOG_8 PLUG-1.2-BE. */
 public record PluginManifest(
     @JsonProperty("id") String id,
     @JsonProperty("name") String name,
@@ -21,15 +21,15 @@ public record PluginManifest(
     @JsonProperty("config") List<ConfigItem> config,
     @JsonProperty("hotUnloadable") Boolean hotUnloadable
 ) {
-    /** Deklaracja assetów frontendowych (ADR 0003): entry to ścieżka względna, nie URL. */
+    /** Frontend asset declaration (ADR 0003): entry is a relative path, not a URL. */
     public record Frontend(@JsonProperty("entry") String entry) {}
 
-    /** Deklaracja artefaktu backendowego (ADR 0003): względna ścieżka do JAR pluginu. */
+    /** Backend artifact declaration (ADR 0003): relative path to the plugin JAR. */
     public record Backend(@JsonProperty("artifact") String artifact) {}
 
     /**
-     * Deklaracja pojedynczego klucza konfiguracji pluginu (PLUG-4.1-BE).
-     * Klucz jest względny; core namespacuje jako {@code plugin.<pluginId>.<key>}.
+     * Declaration of a single plugin configuration key (PLUG-4.1-BE).
+     * The key is relative; the core namespaces it as {@code plugin.<pluginId>.<key>}.
      */
     public record ConfigItem(
         @JsonProperty("key") String key,
